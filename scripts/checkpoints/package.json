@@ -15,6 +15,6 @@
   },
   "dependencies": {
     "@azure/identity": "^4.14.0",
-    "tedious": "^20.3.8"
+    "tedious": "^20.4.1"
   }
 }
